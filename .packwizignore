@@ -1,0 +1,6 @@
+.gitignore
+.direnv
+.envrc
+.jj
+.git
+shell.nix

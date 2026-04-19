@@ -1,0 +1,13 @@
+name = "Creatinho Modpack"
+author = "Misterio7"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "527ab5117a8a09c7f743730949269362b7231f67b7982a5fb68757f12a4fec44"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.227"
